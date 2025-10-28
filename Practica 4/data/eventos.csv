@@ -1,0 +1,6 @@
+id_evento,nombre,fecha,capacidad,precio,categoria
+E001,Taller de Python Avanzado,2024-09-10,50,49.99,Programacion
+E002,Concierto de Jazz Moderno,2024-11-20,200,75.50,Musica
+E003,Charla de Inteligencia Artificial,2024-12-05,100,25.00,Tecnologia
+E004,Seminario Web de Marketing Digital,2024-09-15,150,30.00,Marketing
+E005,Conferencia de Ciberseguridad,2025-01-15,80,60.00,Tecnologia
